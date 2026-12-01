@@ -53,6 +53,7 @@
    "live_sent": "https://vkvideo.ru/video-185096105_456239935",
    "penalties": [],
    "postgame_after": "2026-12-01T22:28:46.946324+03:00",
+   "postgame_sent": true,
    "reminder_sent": true,
    "result_sent": true,
    "score_seen": "5:0",
