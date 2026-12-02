@@ -36,11 +36,16 @@
    "announced": 3,
    "assists": [],
    "final_sent": "2026-12-02T14:11:33.319104+03:00",
-   "goals": [],
+   "goals": [
+    "1|00:31",
+    "1|05:26",
+    "3|46:09"
+   ],
    "live_sent": "https://vkvideo.ru/video-185096105_456239936",
    "penalties": [],
+   "postgame_after": "2026-12-02T21:35:28.804473+03:00",
    "reminder_sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "score_seen": "2:1",
    "scored": [],
    "started_sent": true,
