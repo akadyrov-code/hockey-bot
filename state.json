@@ -32,33 +32,6 @@
  "last_weekly": "2026-W49",
  "league_news_last": 51410,
  "matches": {
-  "905333": {
-   "announced": 3,
-   "assists": [],
-   "final_sent": "2026-12-02T14:11:33.319104+03:00",
-   "goals": [
-    "1|00:31",
-    "1|05:26",
-    "3|46:09"
-   ],
-   "live_sent": "https://vkvideo.ru/video-185096105_456239936",
-   "penalties": [],
-   "postgame_after": "2026-12-02T21:35:28.804473+03:00",
-   "postgame_sent": true,
-   "reminder_sent": true,
-   "result_sent": true,
-   "score_seen": "2:1",
-   "scored": [],
-   "started_sent": true,
-   "statuses": [
-    "1-й период",
-    "1-й перерыв",
-    "2-й период",
-    "2-й перерыв",
-    "3-й период",
-    "матч завершен"
-   ]
-  },
   "905360": {
    "goals": [],
    "live_sent": "",
@@ -271,14 +244,6 @@
   }
  },
  "schedule": {
-  "905333": {
-   "away": "Прогресс",
-   "home": "МХК Кристалл",
-   "id": 905333,
-   "kickoff": "2026-12-02T12:00:00+03:00",
-   "place": "№ 223 Саратов",
-   "tournament": 1432
-  },
   "905360": {
    "away": "Сокол ЧР",
    "home": "МХК Кристалл",
