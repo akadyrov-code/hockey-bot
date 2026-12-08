@@ -33,19 +33,20 @@
  "league_news_last": 51413,
  "matches": {
   "905360": {
-   "announced": 2,
+   "announced": 3,
    "assists": [],
    "goals": [],
    "live_sent": "https://vkvideo.ru/video-185096105_456239937",
    "penalties": [],
    "reminder_sent": true,
    "result_sent": false,
-   "score_seen": "2:0",
+   "score_seen": "3:0",
    "scored": [],
    "started_sent": true,
    "statuses": [
     "1-й период",
-    "1-й перерыв"
+    "1-й перерыв",
+    "2-й период"
    ]
   },
   "905364": {
