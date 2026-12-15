@@ -33,11 +33,17 @@
  "league_news_last": 51421,
  "matches": {
   "905382": {
+   "assists": [],
    "goals": [],
    "live_sent": "https://vkvideo.ru/video-187962548_456239473",
    "penalties": [],
    "reminder_sent": true,
-   "result_sent": false
+   "result_sent": false,
+   "scored": [],
+   "started_sent": true,
+   "statuses": [
+    "1-й период"
+   ]
   },
   "905387": {
    "goals": [],
