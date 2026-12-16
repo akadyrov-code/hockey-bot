@@ -62,11 +62,17 @@
    ]
   },
   "905387": {
+   "assists": [],
    "goals": [],
    "live_sent": "https://vkvideo.ru/video-187962548_456239474",
    "penalties": [],
    "reminder_sent": true,
-   "result_sent": false
+   "result_sent": false,
+   "scored": [],
+   "started_sent": true,
+   "statuses": [
+    "1-й период"
+   ]
   },
   "905398": {
    "goals": [],
