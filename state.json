@@ -46,6 +46,7 @@
    "live_sent": "",
    "penalties": [],
    "postgame_after": "2026-12-19T19:12:42.747895+03:00",
+   "postgame_sent": true,
    "reminder_sent": true,
    "result_sent": true,
    "score_seen": "3:2",
