@@ -61,21 +61,22 @@
    ]
   },
   "905404": {
-   "announced": 6,
+   "announced": 7,
    "assists": [],
    "goals": [],
    "live_sent": "",
    "penalties": [],
    "reminder_sent": true,
    "result_sent": false,
-   "score_seen": "3:3",
+   "score_seen": "4:3",
    "scored": [],
    "started_sent": true,
    "statuses": [
     "1-й период",
     "1-й перерыв",
     "2-й период",
-    "2-й перерыв"
+    "2-й перерыв",
+    "3-й период"
    ]
   },
   "905448": {
