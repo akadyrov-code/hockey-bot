@@ -29,7 +29,7 @@
  "initialized": true,
  "last_daily": "2026-12-18",
  "last_leaders": "2026-12-17",
- "last_weekly": "2026-W51",
+ "last_weekly": "2026-W52",
  "league_news_last": 51428,
  "matches": {
   "905398": {
@@ -475,8 +475,8 @@
   }
  },
  "standings_snap": {
-  "date": "2026-12-14",
-  "points": 24,
-  "pos": 7
+  "date": "2026-12-21",
+  "points": 26,
+  "pos": 8
  }
 }
